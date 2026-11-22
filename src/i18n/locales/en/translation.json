@@ -1,0 +1,1814 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "packages": "Packages",
+    "venues": "Venues",
+    "gallery": "Gallery",
+    "testimonials": "Testimonials",
+    "contact": "Contact",
+    "signIn": "Sign in",
+    "bookYourDate": "Book Your Date",
+    "dashboard": "Dashboard",
+    "logout": "Logout",
+    "customer": {
+      "overview": "Overview",
+      "bookings": "My Bookings",
+      "payments": "Payment History",
+      "schedule": "Wedding Schedule",
+      "checklist": "Preparation Checklist",
+      "notifications": "Notifications",
+      "profile": "My Profile"
+    },
+    "admin": {
+      "workspace": "Workspace",
+      "dashboard": "Dashboard",
+      "bookings": "Booking Management",
+      "customers": "Customer Management",
+      "catalog": "Catalog",
+      "packages": "Wedding Packages",
+      "services": "Service Management",
+      "venues": "Venue Management",
+      "vendors": "Vendor Management",
+      "operations": "Operations",
+      "schedules": "Wedding Schedule",
+      "payments": "Payment Management",
+      "gallery": "Gallery Management",
+      "testimonials": "Testimonials",
+      "system": "System",
+      "reports": "Reports & Analytics",
+      "users": "User Management",
+      "settings": "System Settings"
+    }
+  },
+  "common": {
+    "brand": "EverAfter",
+    "studio": "EverAfter Wedding Studio",
+    "tagline": "Wedding Studio",
+    "announcement": "Thoughtfully planned, beautifully celebrated ✦ Colombo, Sri Lanka",
+    "dashboard": "Dashboard",
+    "myPortal": "My Portal",
+    "portalLabel": "Client Portal",
+    "administration": "Administration",
+    "logout": "Logout",
+    "signIn": "Sign in",
+    "bookYourDate": "Book Your Date",
+    "contactUs": "Contact us",
+    "callUs": "Call us",
+    "writeToUs": "Write to us",
+    "viewAll": "View all",
+    "toggleMenu": "Toggle menu",
+    "sort": "Sort",
+    "clearFilters": "Clear filters",
+    "fullName": "Full name",
+    "email": "Email",
+    "phone": "Phone",
+    "address": "Address",
+    "package": "Package",
+    "venue": "Venue",
+    "service": "Service",
+    "booking": "Booking",
+    "payment": "Payment",
+    "date": "Date",
+    "time": "Time",
+    "dateTime": "Date & Time",
+    "guests": "Guests",
+    "total": "Total",
+    "notes": "Notes",
+    "title": "Title",
+    "description": "Description",
+    "category": "Category",
+    "capacity": "Capacity",
+    "duration": "Duration",
+    "rating": "Rating",
+    "price": "Price",
+    "role": "Role",
+    "status": "Status",
+    "reference": "Reference",
+    "amount": "Amount",
+    "method": "Method",
+    "type": "Type",
+    "location": "Location",
+    "image": "Image",
+    "imageUrl": "Image URL",
+    "published": "Published",
+    "active": "Active",
+    "featured": "Featured",
+    "approved": "Approved",
+    "yes": "Yes",
+    "no": "No",
+    "all": "All",
+    "none": "None selected",
+    "emptyValue": "—",
+    "thisRecord": "this record",
+    "bookings": "Bookings",
+    "revenue": "Revenue",
+    "outstanding": "Outstanding",
+    "thousandsAbbreviation": "k",
+    "actions": {
+      "back": "Back",
+      "continue": "Continue",
+      "reviewSubmission": "Review submission",
+      "submit": "Submit",
+      "submitBooking": "Submit booking request",
+      "submitPayment": "Submit payment",
+      "confirm": "Confirm",
+      "reject": "Reject",
+      "cancel": "Cancel",
+      "save": "Save",
+      "saveChanges": "Save changes",
+      "create": "Create",
+      "delete": "Delete",
+      "edit": "Edit",
+      "view": "View",
+      "viewAll": "View all",
+      "addNew": "Add new",
+      "close": "Close",
+      "retry": "Try again",
+      "markRead": "Mark read",
+      "markAllRead": "Mark all as read",
+      "print": "Print report",
+      "select": "Select",
+      "use": "Use",
+      "send": "Send enquiry",
+      "startBooking": "Start a booking",
+      "verify": "Verify",
+      "viewBooking": "View booking",
+      "viewSchedule": "View schedule",
+      "viewPayments": "View payments",
+      "openChecklist": "Open checklist",
+      "startPlanning": "Start planning",
+      "bookThisPackage": "Book this package",
+      "askQuestion": "Ask a question",
+      "arrangeViewing": "Arrange a viewing",
+      "selectVenue": "Select this venue",
+      "enquire": "Enquire",
+      "buildBooking": "Build your booking",
+      "explorePackages": "Explore Packages",
+      "seeAllPackages": "See all packages",
+      "browseVenues": "Browse venues",
+      "viewFullGallery": "View full gallery",
+      "ourStory": "Our story",
+      "startConversation": "Start a conversation",
+      "talkToUs": "Talk to Us",
+      "sendAnother": "Send another enquiry",
+      "keepBooking": "Keep booking",
+      "submitRequest": "Submit request",
+      "requestCancellation": "Request cancellation",
+      "confirmBooking": "Confirm booking",
+      "cancelBooking": "Cancel booking",
+      "updateStatusTo": "Update status to",
+      "clearFilters": "Clear filters",
+      "sort": "Sort"
+    },
+    "loading": {
+      "default": "Loading",
+      "withLabel": "Loading {{label}}",
+      "checkingAccess": "Checking access",
+      "dashboard": "Loading your dashboard",
+      "bookings": "Loading bookings",
+      "booking": "Loading booking",
+      "payments": "Loading payments",
+      "schedule": "Loading schedule",
+      "checklist": "Loading checklist",
+      "profile": "Loading profile",
+      "notifications": "Loading notifications",
+      "analytics": "Loading analytics",
+      "packages": "Loading packages",
+      "venues": "Loading venues",
+      "services": "Loading services",
+      "gallery": "Loading gallery",
+      "testimonials": "Loading testimonials",
+      "package": "Loading package",
+      "venue": "Loading venue",
+      "settings": "Loading settings",
+      "records": "Loading records",
+      "stories": "Loading stories",
+      "reports": "Building reports"
+    },
+    "error": {
+      "title": "Unable to load content",
+      "fallbackMessage": "Please check your connection and try again.",
+      "retry": "Try again",
+      "requestFailed": "Unable to complete the request",
+      "generic": "Something went wrong. Please try again."
+    },
+    "empty": {
+      "title": "Nothing to show yet",
+      "description": "Please check back soon.",
+      "notFoundTitle": "No records found"
+    },
+    "dialog": {
+      "closeOverlay": "Close dialog",
+      "close": "Close",
+      "confirm": "Confirm",
+      "cancel": "Cancel",
+      "deleteTitle": "Delete record",
+      "deleteMessage": "Are you sure you want to delete “{{name}}”? This action cannot be undone."
+    },
+    "pagination": {
+      "showing": "Showing {{from}}–{{to}} of {{total}}",
+      "previous": "Previous page",
+      "next": "Next page"
+    },
+    "table": {
+      "reference": "Reference",
+      "status": "Status",
+      "actions": "Actions",
+      "searchPlaceholder": "Search records",
+      "loading": "Loading records",
+      "emptyTitle": "No records found"
+    },
+    "search": {
+      "placeholder": "Search"
+    },
+    "filter": {
+      "all": "All"
+    },
+    "aria": {
+      "toggleSidebar": "Toggle sidebar",
+      "closeSidebar": "Close sidebar",
+      "openSidebar": "Open sidebar",
+      "closeMenu": "Close menu",
+      "openMenu": "Open menu",
+      "notifications": "Notifications",
+      "markAsRead": "Mark as read",
+      "markAsPending": "Mark as pending",
+      "markAsComplete": "Mark as complete",
+      "fromDate": "From date",
+      "toDate": "To date"
+    },
+    "imageViewer": {
+      "closeViewer": "Close image viewer",
+      "previous": "Previous image",
+      "next": "Next image",
+      "title": "{{title}}",
+      "counter": "{{current}} / {{total}}"
+    },
+    "social": {
+      "instagram": "Instagram",
+      "facebook": "Facebook"
+    },
+    "contact": {
+      "phone": "{{phone}}",
+      "email": "{{email}}",
+      "hours": "{{hours}}",
+      "address": "{{address}}"
+    },
+    "notFound": {
+      "code": "404",
+      "title": "This page has wandered off",
+      "description": "The page you are looking for does not exist or has moved. Let us take you back to the beginning.",
+      "backHome": "Back to home"
+    },
+    "footer": {
+      "tagline": "A wedding planning studio creating thoughtful, deeply personal celebrations that feel entirely your own.",
+      "explore": "Explore",
+      "more": "More",
+      "getInTouch": "Get in touch",
+      "clientLogin": "Client Login",
+      "copyright": "© {{year}} EverAfter Wedding Studio. All rights reserved.",
+      "crafted": "Crafted with care for your forever."
+    },
+    "logo": {
+      "ariaLabel": "EverAfter home",
+      "name": "EverAfter",
+      "tagline": "Wedding Studio"
+    },
+    "avatar": {
+      "fallback": "EA"
+    }
+  },
+  "status": {
+    "pending": "Pending",
+    "pendingReview": "Pending review",
+    "confirmed": "Confirmed",
+    "completed": "Completed",
+    "cancelled": "Cancelled",
+    "cancellationRequested": "Cancellation requested",
+    "rejected": "Rejected",
+    "active": "Active",
+    "inactive": "Inactive",
+    "suspended": "Suspended",
+    "scheduled": "Scheduled",
+    "verified": "Verified",
+    "pendingVerification": "Pending verification",
+    "awaitingVerification": "Awaiting verification",
+    "available": "Available",
+    "approved": "Approved",
+    "featured": "Featured",
+    "published": "Published",
+    "success": "Success",
+    "payment": "Payment",
+    "reminder": "Reminder",
+    "info": "Info",
+    "highDemand": "High demand",
+    "standard": "Standard"
+  },
+  "validation": {
+    "required": "{{label}} is required",
+    "minLength": "{{label}} must be at least {{length}} characters",
+    "positiveNumber": "{{label}} must be greater than zero",
+    "generic": "Something went wrong. Please try again.",
+    "email": {
+      "invalid": "Enter a valid email address",
+      "registered": "Email is already registered"
+    },
+    "phone": {
+      "invalid": "Enter a valid phone number"
+    },
+    "date": {
+      "required": "Date is required",
+      "future": "Select a date today or later"
+    },
+    "password": {
+      "mismatch": "Passwords do not match"
+    },
+    "status": {
+      "required": "Status is required"
+    },
+    "labels": {
+      "value": "Value",
+      "email": "Email",
+      "password": "Password",
+      "fullName": "Full name",
+      "fullNameField": "Full name",
+      "confirmation": "Confirmation",
+      "booking": "Booking",
+      "paymentReference": "Payment reference",
+      "amount": "Amount",
+      "studioName": "Studio name",
+      "contactEmail": "Contact email",
+      "depositPercentage": "Deposit percentage",
+      "field": "Field",
+      "bride": "Bride's name",
+      "groom": "Groom's name",
+      "guestCount": "Guest count",
+      "phone": "Phone",
+      "subject": "Subject",
+      "message": "Message"
+    }
+  },
+  "messages": {
+    "fieldRequired": "{{field}} is required",
+    "reasonRequired": "Please provide a reason",
+    "auth": {
+      "signInFailed": "Sign in failed",
+      "accountReady": "Your account is ready",
+      "accountCreateFailed": "Unable to create your account",
+      "invalidCredentials": "Invalid email or password",
+      "emailExists": "An account with this email already exists",
+      "accountCreated": "Account created successfully"
+    },
+    "success": {
+      "profileUpdated": "Profile updated",
+      "paymentSubmitted": "Payment submitted for verification",
+      "allNotificationsRead": "All notifications marked as read",
+      "taskMarkedPending": "Task marked as pending",
+      "taskCompleted": "Task completed",
+      "cancellationRequested": "Cancellation request submitted",
+      "bookingMarkedAs": "Booking marked as {{status}}",
+      "bookingConfirmed": "Booking confirmed",
+      "paymentVerified": "Payment verified",
+      "settingsSaved": "Settings saved",
+      "recordUpdated": "Record updated",
+      "recordCreated": "Record created",
+      "recordDeleted": "Record deleted"
+    },
+    "error": {
+      "profileUpdateFailed": "Unable to update profile",
+      "bookingNotFound": "Booking not found.",
+      "unableToSaveRecord": "Unable to save record",
+      "unableToDeleteRecord": "Unable to delete record",
+      "unableToSaveSettings": "Unable to save settings",
+      "recordNotFound": "Record not found",
+      "methodNotAllowed": "Method not allowed",
+      "unauthorized": "Unauthorized",
+      "paymentNotFound": "Payment not found",
+      "checklistItemNotFound": "Checklist item not found",
+      "notificationNotFound": "Notification not found",
+      "noMockRoute": "No mock route for {{method}} {{path}}"
+    },
+    "contact": {
+      "success": "Thank you — your enquiry has been sent",
+      "error": "Unable to send your enquiry"
+    },
+    "booking": {
+      "success": "Your booking request has been submitted",
+      "error": "Unable to submit your booking",
+      "dateUnavailable": "That venue is already booked for this date. Please choose another date or venue.",
+      "noLongerAvailable": "This venue is no longer available for your selected date. Please go back and choose another date."
+    }
+  },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System default",
+    "toggle": "Toggle theme",
+    "lightMode": "Light mode",
+    "darkMode": "Dark mode"
+  },
+  "language": {
+    "label": "Language",
+    "select": "Select language",
+    "english": "English",
+    "khmer": "ខ្មែរ"
+  },
+  "auth": {
+    "login": {
+      "title": "Sign In",
+      "eyebrow": "Welcome back",
+      "heading": "Sign in to your account",
+      "subtitle": "Access your bookings, payments and wedding plans.",
+      "field": {
+        "email": "Email address",
+        "password": "Password"
+      },
+      "placeholder": {
+        "email": "you@example.com",
+        "password": "Your password"
+      },
+      "password": {
+        "show": "Show password",
+        "hide": "Hide password"
+      },
+      "submit": {
+        "label": "Sign in",
+        "loading": "Signing in..."
+      },
+      "newHere": "New to EverAfter?",
+      "createAccountLink": "Create an account",
+      "backToWebsite": "← Back to website",
+      "status": {
+        "loading": "Signing in...",
+        "success": "Welcome back!",
+        "error": "Sign in failed"
+      }
+    },
+    "register": {
+      "title": "Create Account",
+      "eyebrow": "Join EverAfter",
+      "heading": "Create your account",
+      "subtitle": "Plan your celebration, track bookings and stay on top of every detail.",
+      "field": {
+        "fullName": "Full name",
+        "email": "Email address",
+        "phone": "Phone number",
+        "password": "Password",
+        "confirmPassword": "Confirm password"
+      },
+      "placeholder": {
+        "fullName": "Your full name",
+        "email": "you@example.com",
+        "phone": "+94 77 000 0000",
+        "password": "At least 8 characters",
+        "confirmPassword": "Repeat password"
+      },
+      "terms": "I agree to be contacted about my wedding enquiry and accept the platform terms.",
+      "submit": {
+        "label": "Create account",
+        "loading": "Creating account..."
+      },
+      "benefit": {
+        "bookings": "Plan and track your bookings",
+        "payments": "View payments and schedules",
+        "checklist": "Stay on top of your checklist"
+      },
+      "haveAccount": "Already registered?",
+      "signInLink": "Sign in",
+      "status": {
+        "loading": "Creating account...",
+        "success": "Account created!",
+        "error": "Registration failed"
+      }
+    },
+    "demo": {
+      "title": "Demo accounts",
+      "role": {
+        "admin": "Admin",
+        "customer": "Customer"
+      },
+      "account": "{{role}}: {{email}}",
+      "use": "Use"
+    },
+    "layout": {
+      "quote": "“The beginning of a story you will tell for the rest of your lives.”",
+      "studio": "EverAfter Wedding Studio",
+      "copyright": "© {{year}} EverAfter. All rights reserved."
+    },
+    "logout": {
+      "loading": "Signing out...",
+      "success": "Signed out",
+      "error": "Sign out failed"
+    }
+  },
+  "public": {
+    "home": {
+      "documentTitle": "Your Dream Wedding Begins Here",
+      "hero": {
+        "imageAlt": "A wedding couple celebrating",
+        "studio": "EverAfter Wedding Studio",
+        "title": "Your Dream Wedding Begins Here",
+        "subtitle": "We design and coordinate intimate, beautiful celebrations that feel entirely yours — thoughtfully planned from the first conversation to the final dance.",
+        "scroll": "Scroll"
+      },
+      "stats": {
+        "celebrationsValue": "250+",
+        "celebrationsLabel": "Celebrations crafted",
+        "experienceValue": "12 years",
+        "experienceLabel": "Planning experience",
+        "partnersValue": "40+",
+        "partnersLabel": "Trusted partners"
+      },
+      "services": {
+        "eyebrow": "What we do",
+        "title": "Explore Our Services",
+        "subtitle": "From the first moodboard to the last guest, we take care of every detail so you can be present for every moment.",
+        "viewAll": "View all services"
+      },
+      "packages": {
+        "eyebrow": "Curated for you",
+        "title": "Featured Wedding Packages",
+        "subtitle": "Considered packages that can be tailored to your story, your style and your guests.",
+        "seeAll": "See all packages"
+      },
+      "venues": {
+        "eyebrow": "Remarkable settings",
+        "title": "Featured Wedding Venues",
+        "subtitle": "From sunlit gardens to grand ballrooms, discover a setting that speaks for you.",
+        "browse": "Browse venues"
+      },
+      "gallery": {
+        "eyebrow": "Moments we love",
+        "title": "Our Wedding Gallery",
+        "subtitle": "A glimpse into the days we have been lucky enough to be part of.",
+        "viewFull": "View full gallery",
+        "emptyTitle": "No photographs yet"
+      },
+      "about": {
+        "imageAlt": "A beautifully styled wedding",
+        "yearsValue": "12",
+        "yearsLabel": "Years of celebration",
+        "eyebrow": "Why choose us",
+        "title": "A calm hand, a creative eye and a heart for the details",
+        "subtitle": "Planning a wedding should feel as joyful as the day itself. We bring structure to the process and warmth to every conversation.",
+        "feature1Title": "Personal, unhurried planning",
+        "feature1Text": "We listen first, then design a celebration around the two of you.",
+        "feature2Title": "One dedicated coordinator",
+        "feature2Text": "A single point of contact from your first enquiry to the final send-off.",
+        "feature3Title": "Trusted creative partners",
+        "feature3Text": "A carefully chosen network of florists, photographers and makers.",
+        "feature4Title": "Transparent, clear pricing",
+        "feature4Text": "Honest estimates and no surprises — you always know where you stand."
+      },
+      "testimonials": {
+        "title": "Customer Testimonials",
+        "subtitle": "The most meaningful part of what we do is hearing how the day felt."
+      },
+      "cta": {
+        "eyebrow": "Your date is waiting",
+        "title": "Let’s begin your story",
+        "subtitle": "Tell us what you are dreaming of. We will help you find the right setting, the right team and a plan that feels easy from day one."
+      },
+      "contact": {
+        "visitLabel": "Visit the studio",
+        "writeToUs": "Write to us"
+      }
+    },
+    "about": {
+      "documentTitle": "About Us",
+      "hero": {
+        "eyebrow": "Our story",
+        "title": "A studio built on love and intention",
+        "subtitle": "EverAfter began with a simple belief: a wedding should feel personal, not produced."
+      },
+      "story": {
+        "imageAlt": "Wedding ceremony",
+        "eyebrow": "Who we are",
+        "title": "Twelve years of celebrating love stories",
+        "paragraph1": "We started as a small team of planners and creative friends in Colombo, helping couples turn a handful of ideas into days that felt completely their own. Over twelve years, we have had the privilege of guiding more than 250 celebrations — intimate garden ceremonies, grand heritage affairs and destination weekends.",
+        "paragraph2": "What has not changed is our approach. We listen before we suggest. We plan with clarity and care. And on the day itself, we work quietly in the background so that you can be fully present in the moments that matter."
+      },
+      "values": {
+        "genuineCare": {
+          "title": "Genuine care",
+          "text": "We treat every wedding as though it were our own — with patience, warmth and honesty."
+        },
+        "thoughtfulDesign": {
+          "title": "Thoughtful design",
+          "text": "We work with what is seasonal, local and meaningful, creating beauty without excess."
+        },
+        "peopleFirst": {
+          "title": "People first",
+          "text": "The day is about you and your guests. We design the experience around them."
+        },
+        "quietPrecision": {
+          "title": "Quiet precision",
+          "text": "Behind an effortless day is a team that has thought through every detail."
+        }
+      },
+      "process": {
+        "eyebrow": "How we work",
+        "title": "A simple, considered process",
+        "subtitle": "No overwhelm. No endless checklists. Just a clear path to a day you will remember.",
+        "step1Title": "Listen",
+        "step1Text": "We start with a conversation about you, your style and what matters most.",
+        "step2Title": "Design",
+        "step2Text": "We shape a concept, shortlist venues and build a plan around your priorities.",
+        "step3Title": "Prepare",
+        "step3Text": "We coordinate every supplier, timeline and detail in the weeks leading up.",
+        "step4Title": "Celebrate",
+        "step4Text": "We manage the day quietly so you can enjoy it from beginning to end."
+      }
+    },
+    "services": {
+      "documentTitle": "Our Services",
+      "hero": {
+        "eyebrow": "What we offer",
+        "title": "Services for every beautiful detail",
+        "subtitle": "Choose only what you need, or let us bring together a complete team for your celebration."
+      },
+      "section": {
+        "eyebrow": "Our services",
+        "title": "Thoughtfully chosen partners, seamlessly coordinated",
+        "subtitle": "Every service is delivered by people we know and trust, working together under one plan."
+      },
+      "help": "Not sure what you need? We will help you decide.",
+      "empty": {
+        "published": "No services published"
+      }
+    },
+    "packages": {
+      "documentTitle": "Wedding Packages",
+      "documentTitleDetail": "Wedding Package",
+      "hero": {
+        "eyebrow": "Packages",
+        "title": "Find the perfect fit",
+        "subtitle": "Explore our collections, then make it yours. Every package can be tailored to your date, your guests and your vision."
+      },
+      "section": {
+        "eyebrow": "Our collections",
+        "title": "Wedding Packages",
+        "subtitle": "A starting point for the celebration you have been imagining."
+      },
+      "search": {
+        "placeholder": "Search packages…"
+      },
+      "filter": {
+        "allCategories": "All categories"
+      },
+      "sort": {
+        "featuredFirst": "Featured first",
+        "priceAsc": "Price: low to high",
+        "priceDesc": "Price: high to low",
+        "highestRated": "Highest rated"
+      },
+      "count": {
+        "one": "{{count}} package",
+        "other": "{{count}} packages"
+      },
+      "empty": {
+        "published": "No packages published",
+        "searchTitle": "No packages match your search",
+        "searchDescription": "Try a different keyword or category."
+      },
+      "detail": {
+        "notFoundTitle": "Package not found",
+        "notFoundMessage": "This package is no longer available.",
+        "category": "{{category}}",
+        "name": "{{name}}",
+        "tagline": "{{tagline}}",
+        "imageAlt": "{{name}}",
+        "experienceEyebrow": "The experience",
+        "experienceTitle": "Every detail, considered",
+        "description": "{{description}}",
+        "includedTitle": "What’s included",
+        "includedItem": "{{item}}",
+        "durationLabel": "Duration",
+        "durationValue": "{{value}}",
+        "capacityLabel": "Capacity",
+        "capacityValue": "{{value}}",
+        "guestRatingLabel": "Guest rating",
+        "guestRatingValue": "{{rating}} / 5",
+        "investmentLabel": "Investment starts at",
+        "price": "{{price}}",
+        "finalQuoteNote": "Final quote depends on date, venue and additional services.",
+        "bespokeNote": "Not quite right? We will happily create a bespoke package around your plans."
+      },
+      "card": {
+        "imageAlt": "{{name}}",
+        "category": "{{category}}",
+        "featured": "Featured",
+        "startingFrom": "Starting from",
+        "price": "{{price}}",
+        "duration": "{{duration}}",
+        "tagline": "{{tagline}}"
+      },
+      "related": {
+        "eyebrow": "More options",
+        "title": "You might also love"
+      }
+    },
+    "venues": {
+      "documentTitle": "Wedding Venues",
+      "documentTitleDetail": "Wedding Venue",
+      "hero": {
+        "eyebrow": "Venues",
+        "title": "A setting for every story",
+        "subtitle": "Discover spaces we know well — each one chosen for the way it makes a celebration feel."
+      },
+      "section": {
+        "eyebrow": "Explore",
+        "title": "Wedding Venues",
+        "subtitle": "Filter by style and size to find a place that fits your day."
+      },
+      "search": {
+        "placeholder": "Search venues…"
+      },
+      "filter": {
+        "allTypes": "All types",
+        "anyCapacity": "Any capacity",
+        "upTo100": "Up to 100 guests",
+        "from100To200": "100 – 200 guests",
+        "over200": "200+ guests"
+      },
+      "count": {
+        "one": "{{count}} venue",
+        "other": "{{count}} venues"
+      },
+      "empty": {
+        "published": "No venues published",
+        "searchTitle": "No venues match your search",
+        "searchDescription": "Try adjusting your filters."
+      },
+      "detail": {
+        "notFound": "Venue not found.",
+        "type": "{{type}}",
+        "name": "{{name}}",
+        "imageAlt": "{{name}}",
+        "location": "{{location}}",
+        "settingEyebrow": "The setting",
+        "settingTitle": "About this venue",
+        "description": "{{description}}",
+        "amenitiesTitle": "Amenities",
+        "amenity": "{{amenity}}",
+        "photographsTitle": "Photographs",
+        "photoAlt": "{{venueName}} photo {{number}}",
+        "hireFrom": "Venue hire from",
+        "price": "{{price}}",
+        "onRequest": "On request",
+        "accommodates": "Accommodates up to {{capacity}} guests"
+      },
+      "card": {
+        "imageAlt": "{{name}}",
+        "type": "{{type}}",
+        "location": "{{location}}",
+        "guests": "{{capacity}} guests",
+        "pricePerEvent": "{{price}} / event"
+      }
+    },
+    "servicesCard": {
+      "imageAlt": "{{name}}",
+      "category": "{{category}}",
+      "name": "{{name}}",
+      "description": "{{description}}",
+      "price": "{{price}}",
+      "priceUnit": "/ {{unit}}"
+    },
+    "gallery": {
+      "documentTitle": "Gallery",
+      "hero": {
+        "eyebrow": "Gallery",
+        "title": "Moments worth remembering",
+        "subtitle": "A collection of days filled with beauty, emotion and the people who matter most."
+      },
+      "section": {
+        "eyebrow": "Our work",
+        "title": "Wedding Gallery",
+        "subtitle": "Browse by moment, and click any photograph to view it full size."
+      },
+      "filter": {
+        "all": "All",
+        "category": "{{category}}"
+      },
+      "imageAlt": "{{title}}",
+      "card": {
+        "title": "{{title}}",
+        "category": "{{category}}"
+      },
+      "empty": {
+        "title": "No photographs found",
+        "description": "Try a different category."
+      }
+    },
+    "testimonials": {
+      "documentTitle": "Testimonials",
+      "hero": {
+        "eyebrow": "Testimonials",
+        "title": "Stories in their own words",
+        "subtitle": "The trust couples place in us is the greatest compliment of all."
+      },
+      "section": {
+        "eyebrow": "Kind words",
+        "title": "From our couples",
+        "subtitle": "Real words from the celebrations we have been part of."
+      },
+      "quote": "“{{comment}}”",
+      "imageAlt": "{{customerName}}",
+      "customerName": "{{customerName}}",
+      "eventDate": "{{date}}",
+      "home": {
+        "emptyTitle": "No reviews yet"
+      },
+      "page": {
+        "emptyTitle": "No testimonials yet"
+      },
+      "emptyDescription": "Reviews will appear here once published.",
+      "carousel": {
+        "previous": "Previous testimonial",
+        "show": "Show testimonial {{number}}",
+        "next": "Next testimonial"
+      }
+    },
+    "contact": {
+      "documentTitle": "Contact Us",
+      "hero": {
+        "eyebrow": "Contact",
+        "title": "Let’s talk about your day",
+        "subtitle": "Share your plans with us. We usually reply within one working day."
+      },
+      "section": {
+        "eyebrow": "Get in touch",
+        "title": "We would love to hear from you",
+        "subtitle": "Whether you have a date in mind or just a few ideas, start the conversation here."
+      },
+      "info": {
+        "visitLabel": "Visit us",
+        "callLabel": "Call us",
+        "emailLabel": "Email us",
+        "hoursLabel": "Studio hours"
+      },
+      "studio": {
+        "title": "Visit the studio",
+        "description": "Our studio is open by appointment. Call ahead and we will make time for you and your plans."
+      },
+      "form": {
+        "title": "Send an enquiry",
+        "subtitle": "Fill in the details below and we will get back to you.",
+        "fullName": "Full name",
+        "fullNamePlaceholder": "Your name",
+        "email": "Email address",
+        "emailPlaceholder": "you@example.com",
+        "phone": "Phone number",
+        "phonePlaceholder": "+94 77 000 0000",
+        "preferredDate": "Preferred wedding date",
+        "subject": "Subject",
+        "selectTopic": "Select a topic",
+        "subjectWeddingPlanning": "Wedding planning",
+        "subjectPackageEnquiry": "Package enquiry",
+        "subjectVenueViewing": "Venue viewing",
+        "subjectOther": "Other",
+        "message": "Your message",
+        "messagePlaceholder": "Tell us a little about your plans…",
+        "sending": "Sending…",
+        "send": "Send enquiry"
+      },
+      "success": {
+        "title": "Message received",
+        "description": "Thank you for reaching out. We will be in touch shortly. Your enquiry reference is {{reference}}.",
+        "sendAnother": "Send another enquiry"
+      }
+    },
+    "booking": {
+      "documentTitle": "Book Your Wedding",
+      "header": {
+        "eyebrow": "Booking request",
+        "title": "Plan your celebration",
+        "subtitle": "Eight simple steps. You can go back and change anything before submitting."
+      },
+      "progress": {
+        "step": "Step {{current}} of {{total}}",
+        "number": "0{{number}}"
+      },
+      "steps": {
+        "package": "Package",
+        "venue": "Venue",
+        "services": "Services",
+        "dateTime": "Date & Time",
+        "couple": "The Couple",
+        "contact": "Contact",
+        "review": "Review",
+        "submit": "Submit"
+      },
+      "actions": {
+        "back": "Back",
+        "continue": "Continue",
+        "reviewSubmission": "Review submission",
+        "submit": "Submit booking request"
+      },
+      "packages": {
+        "emptyTitle": "No packages available",
+        "emptyDescription": "Please contact us to plan a bespoke celebration.",
+        "intro": "Choose a package as your starting point. You can add more later.",
+        "category": "{{category}}",
+        "name": "{{name}}",
+        "price": "{{price}}",
+        "imageAlt": "{{name}}",
+        "selectError": "Please select a wedding package."
+      },
+      "venues": {
+        "emptyTitle": "No venues available",
+        "emptyDescription": "Please contact us for venue options.",
+        "intro": "Select the setting for your ceremony and celebration.",
+        "typeLocation": "{{type}} · {{location}}",
+        "capacityPrice": "Up to {{capacity}} guests · {{price}} venue hire",
+        "priceOnRequest": "Price on request",
+        "imageAlt": "{{name}}",
+        "selectError": "Please select a venue."
+      },
+      "services": {
+        "emptyTitle": "No additional services",
+        "emptyDescription": "You can continue without adding services.",
+        "intro": "Optional — choose any extras you would like included in your estimate.",
+        "name": "{{name}}",
+        "description": "{{description}}",
+        "price": "{{price}}"
+      },
+      "dateTime": {
+        "intro": "Choose your preferred date and ceremony start time. We confirm final availability before approval.",
+        "weddingDate": "Wedding date",
+        "ceremonyTime": "Ceremony time",
+        "timeOption": "{{time}}",
+        "checking": "Checking availability…",
+        "checkUnavailable": "Availability check unavailable: {{error}}",
+        "available": "{{venue}} appears available on {{date}}.",
+        "booked": "{{venue}} is already booked on {{date}}. Please choose another date.",
+        "selectVenueHint": "Select a venue in step 2 to check availability.",
+        "validation": {
+          "dateRequired": "Date is required",
+          "dateFuture": "Select a date today or later",
+          "timeRequired": "Time is required"
+        }
+      },
+      "couple": {
+        "intro": "Tell us who we are celebrating.",
+        "brideName": "Bride’s full name",
+        "groomName": "Groom’s full name",
+        "note": "We use these names for your booking documents and schedule. You can update them later from your portal.",
+        "validation": {
+          "brideRequired": "Bride’s name is required",
+          "groomRequired": "Groom’s name is required"
+        }
+      },
+      "contact": {
+        "intro": "How many guests should we plan for, and how can we reach you?",
+        "guestCount": "Estimated guest count",
+        "contactNumber": "Contact number",
+        "email": "Email address",
+        "anythingElse": "Anything we should know?",
+        "anythingElseHint": "Optional — share any preferences, cultural traditions or accessibility needs.",
+        "guestPlaceholder": "e.g. 150",
+        "phonePlaceholder": "+94 77 000 0000",
+        "emailPlaceholder": "you@example.com",
+        "notesPlaceholder": "Tell us about your vision…",
+        "validation": {
+          "guestRequired": "Guest count is required",
+          "guestPositive": "Guest count must be greater than zero",
+          "phoneRequired": "Phone is required",
+          "phoneInvalid": "Enter a valid phone number",
+          "emailRequired": "Email is required",
+          "emailInvalid": "Enter a valid email address"
+        }
+      },
+      "review": {
+        "intro": "Please review everything before moving to the final step.",
+        "package": "Package",
+        "venue": "Venue",
+        "date": "Date",
+        "coupleLabel": "Couple",
+        "coupleValue": "{{bride}} & {{groom}}",
+        "guests": "Guests",
+        "guestsValue": "{{count}}",
+        "contactLabel": "Contact",
+        "contactValue": "{{email}} · {{phone}}",
+        "dateValue": "{{date}} · {{time}}",
+        "additionalServices": "Additional services",
+        "serviceNames": "{{names}}",
+        "noneSelected": "None selected",
+        "yourNotes": "Your notes",
+        "notesValue": "{{notes}}",
+        "terms": "I confirm the details above are correct and understand that final confirmation is subject to backend validation and venue availability.",
+        "validation": {
+          "terms": "Please accept the booking terms"
+        },
+        "errorMessage": "{{error}}",
+        "estimateLine": "Estimated total: {{total}} · Required deposit: {{deposit}}"
+      },
+      "submit": {
+        "intro": "One last check — your request will be reviewed by our team.",
+        "ready": "Ready to submit",
+        "title": "{{bride}} & {{groom}}",
+        "summary": "{{date}} at {{time}} · {{guests}} guests",
+        "estimatedTotal": "Estimated total",
+        "depositRequired": "Deposit required",
+        "errorMessage": "{{error}}",
+        "note": "Submitting creates a pending request. No payment is taken at this stage. Our team will contact you to confirm before any deposit is due.",
+        "noLongerAvailable": "This venue is no longer available for your selected date. Please go back and choose another date.",
+        "toastSuccess": "Your booking request has been submitted",
+        "toastError": "Unable to submit your booking"
+      },
+      "summary": {
+        "title": "Your estimate",
+        "subtitle": "Updated as you build your booking.",
+        "package": "Package",
+        "packageWithName": "Package ({{name}})",
+        "venue": "Venue",
+        "venueWithName": "Venue ({{name}})",
+        "serviceName": "{{name}}",
+        "servicePrice": "{{price}}",
+        "noServices": "No additional services selected",
+        "total": "Estimated total",
+        "deposit": "Required deposit ({{percentage}}%)",
+        "weddingDate": "Wedding date",
+        "weddingDateValue": "{{date}}",
+        "note": "This is an estimate only. Final pricing and confirmation are validated by our team against your selected date and venue."
+      },
+      "submitted": {
+        "eyebrow": "Request received",
+        "title": "Thank you, {{firstName}}",
+        "description": "Your booking request is with our team. We will review the details and confirm availability before finalising your date.",
+        "referenceLabel": "Reference",
+        "referenceValue": "{{reference}}",
+        "packageValue": "{{package}}",
+        "venueValue": "{{venue}}",
+        "dateValue": "{{date}} · {{time}}",
+        "statusLabel": "Status",
+        "viewBookings": "View my bookings",
+        "backToWebsite": "Back to website"
+      }
+    },
+    "footer": {
+      "copyright": "© {{year}} EverAfter Wedding Studio. All rights reserved.",
+      "crafted": "Crafted with care for your forever."
+    }
+  },
+  "customer": {
+    "overview": {
+      "documentTitle": "Dashboard Overview",
+      "welcome": "Welcome back",
+      "greeting": "Hello, {{firstName}}",
+      "subtitle": "Here is where things stand with your celebration.",
+      "planAnotherWedding": "Plan another wedding",
+      "stats": {
+        "totalBookings": "Total bookings",
+        "activeBookings": "Active bookings",
+        "paidToDate": "Paid to date",
+        "checklistDone": "Checklist done",
+        "checklistNote": "{{completed}} of {{total}} tasks"
+      },
+      "upcoming": {
+        "title": "Your upcoming wedding",
+        "countdownUnavailable": "—",
+        "countdownLabel": "Days to go",
+        "meta": "{{reference}} · {{package}}",
+        "couple": "{{bride}} & {{groom}}",
+        "date": "Date",
+        "balance": "Balance",
+        "empty": {
+          "title": "No upcoming wedding",
+          "description": "When you make a booking, your next celebration will appear here.",
+          "action": "Start planning"
+        }
+      },
+      "actions": {
+        "viewBooking": "View booking",
+        "viewSchedule": "View schedule"
+      },
+      "payment": {
+        "title": "Payment summary",
+        "totalBooked": "Total booked",
+        "paid": "Paid",
+        "outstanding": "Outstanding",
+        "view": "View payments"
+      },
+      "preparation": {
+        "title": "Preparation",
+        "badge": "{{percentage}}% complete",
+        "subtitle": "Stay on track with your planning tasks.",
+        "openChecklist": "Open checklist"
+      },
+      "recentBookings": {
+        "title": "Recent bookings",
+        "meta": "{{reference}} · {{date}}",
+        "empty": {
+          "title": "No bookings yet"
+        }
+      },
+      "recentNotifications": {
+        "title": "Recent notifications"
+      }
+    },
+    "bookings": {
+      "heading": "Your bookings",
+      "subtitle": "Track every request and its current status.",
+      "filter": {
+        "allStatuses": "All statuses"
+      },
+      "table": {
+        "package": "Package",
+        "weddingDate": "Wedding date",
+        "guests": "Guests",
+        "total": "Total"
+      },
+      "empty": {
+        "title": "No bookings found",
+        "description": "Adjust your filters or start a new booking."
+      },
+      "startBooking": "Start a booking",
+      "details": {
+        "documentTitle": "Booking Details",
+        "allBookings": "← All bookings",
+        "submittedMeta": "{{reference}} · Submitted {{date}}",
+        "cancellationPending": "Your cancellation request has been submitted and is awaiting review.",
+        "reason": "Reason: {{reason}}",
+        "status": {
+          "title": "Booking status"
+        },
+        "celebration": {
+          "title": "Celebration details",
+          "bride": "Bride",
+          "groom": "Groom",
+          "package": "Package",
+          "venue": "Venue",
+          "date": "Date",
+          "time": "Time",
+          "guests": "Guests",
+          "contact": "Contact",
+          "notes": "Your notes",
+          "additionalServices": "Additional services"
+        },
+        "schedule": {
+          "title": "Wedding schedule",
+          "full": "Full schedule",
+          "empty": "No schedule items have been added yet.",
+          "eventMeta": "{{date}} · {{time}} · {{location}}"
+        },
+        "payment": {
+          "title": "Payment overview",
+          "totalEstimate": "Total estimate",
+          "depositRequired": "Deposit required",
+          "paid": "Paid",
+          "balance": "Balance",
+          "viewHistory": "View payment history"
+        },
+        "glance": {
+          "title": "At a glance",
+          "weddingDate": "Wedding date",
+          "startTime": "Start time",
+          "venue": "Venue",
+          "guestCount": "Guest count",
+          "created": "Created"
+        },
+        "modal": {
+          "subtitle": "Your request will be reviewed according to our cancellation policy.",
+          "reasonLabel": "Reason for cancellation",
+          "reasonPlaceholder": "Tell us why you would like to cancel…",
+          "keepBooking": "Keep booking",
+          "submitRequest": "Submit request"
+        }
+      }
+    },
+    "payments": {
+      "heading": "Payment history",
+      "subtitle": "All payments recorded against your bookings.",
+      "submitPayment": "Submit a payment",
+      "stats": {
+        "verified": "Verified payments",
+        "awaitingVerification": "Awaiting verification",
+        "outstandingBalance": "Outstanding balance"
+      },
+      "table": {
+        "booking": "Booking",
+        "amount": "Amount",
+        "method": "Method",
+        "type": "Type",
+        "submitted": "Submitted",
+        "bookingFallback": "#{{id}}"
+      },
+      "empty": {
+        "title": "No payments recorded",
+        "description": "Submit a payment once your booking has been confirmed."
+      },
+      "modal": {
+        "subtitle": "Our team will verify the payment before updating your balance.",
+        "submit": "Submit payment"
+      },
+      "form": {
+        "selectBooking": "Select a booking",
+        "bookingOption": "{{reference}} — {{package}}",
+        "amountLkr": "Amount (LKR)",
+        "amountPlaceholder": "0",
+        "paymentMethod": "Payment method",
+        "paymentReference": "Payment reference",
+        "referencePlaceholder": "Transaction or deposit reference",
+        "notes": "Notes",
+        "notesPlaceholder": "Optional details"
+      },
+      "method": {
+        "bankTransfer": "Bank transfer",
+        "card": "Card",
+        "cash": "Cash"
+      }
+    },
+    "schedule": {
+      "heading": "Your wedding schedule",
+      "subtitle": "Meetings, rehearsals and milestones — all in one place.",
+      "empty": {
+        "title": "No events scheduled",
+        "description": "Your coordinator will add key dates here as planning progresses."
+      },
+      "upcoming": "Upcoming",
+      "pastEvents": "Past events"
+    },
+    "checklist": {
+      "heading": "Preparation checklist",
+      "subtitle": "The little things that make the big day feel effortless.",
+      "completedBadge": "{{completed}} of {{total}} completed",
+      "progressLabel": "Your progress",
+      "progressPercent": "{{percentage}}%",
+      "filter": {
+        "allTasks": "All tasks",
+        "pending": "Pending",
+        "completed": "Completed"
+      },
+      "empty": {
+        "title": "Nothing here yet",
+        "description": "Try a different filter."
+      },
+      "filteredResults": "Filtered results",
+      "due": "Due {{date}}"
+    },
+    "notifications": {
+      "heading": "Notifications",
+      "subtitle": "Updates about your bookings, payments and planning.",
+      "markAllRead": "Mark all as read",
+      "filter": {
+        "all": "All",
+        "unread": "Unread ({{count}})",
+        "read": "Read"
+      },
+      "empty": {
+        "title": "No notifications",
+        "description": "You are all caught up."
+      },
+      "markRead": "Mark read"
+    },
+    "profile": {
+      "heading": "My profile",
+      "subtitle": "Keep your contact details up to date so we can reach you easily.",
+      "accountLabel": "Client account",
+      "editDetails": "Edit details",
+      "editDetailsDescription": "Your name and email are used across all booking documents.",
+      "form": {
+        "fullName": "Full name",
+        "emailAddress": "Email address",
+        "phoneNumber": "Phone number",
+        "saveChanges": "Save changes",
+        "saving": "Saving…"
+      }
+    }
+  },
+  "admin": {
+    "layout": {
+      "toggleSidebar": "Toggle sidebar",
+      "closeSidebar": "Close sidebar",
+      "searchBookingsPlaceholder": "Search bookings…",
+      "notifications": "Notifications",
+      "openMenu": "Open menu"
+    },
+    "common": {
+      "loading": "Loading {{title}}",
+      "addNew": "Add new",
+      "editTitle": "Edit {{title}}",
+      "addTitle": "Add {{title}}",
+      "updateSubtitle": "Update the details below.",
+      "createSubtitle": "Fill in the details to create a new record.",
+      "searchPlaceholder": "Search records",
+      "emptyTitle": "No records found",
+      "selectPlaceholder": "Select {{field}}",
+      "reference": "Reference",
+      "customer": "Customer",
+      "package": "Package",
+      "venue": "Venue",
+      "date": "Date",
+      "time": "Time",
+      "email": "Email",
+      "phone": "Phone",
+      "location": "Location",
+      "category": "Category",
+      "capacity": "Capacity",
+      "priceLkr": "Price (LKR)",
+      "image": "Image",
+      "imageUrl": "Image URL",
+      "featuredOnHomepage": "Featured on homepage",
+      "allStatuses": "All statuses",
+      "popularPackages": "Popular packages",
+      "value": "Value",
+      "status": "Status"
+    },
+    "overview": {
+      "documentTitle": "Admin Dashboard",
+      "eyebrow": "Overview",
+      "greeting": "Good to see you",
+      "subtitle": "Here is how the studio is doing today.",
+      "viewFullReports": "View full reports",
+      "totalRevenue": "Total revenue",
+      "totalBookings": "Total bookings",
+      "pendingBookings": "Pending bookings",
+      "confirmedWeddings": "Confirmed weddings",
+      "totalCustomers": "Total customers",
+      "upcomingWeddings": "Upcoming weddings",
+      "revenueOverview": "Revenue overview",
+      "revenueSubtitle": "Verified payments by month",
+      "thisYear": "This year",
+      "popularPackagesSubtitle": "Bookings by package",
+      "bookingActivity": "Booking activity",
+      "paymentSummary": "Payment summary",
+      "managePayments": "Manage payments",
+      "recentBookings": "Recent bookings",
+      "noBookingsYet": "No bookings yet"
+    },
+    "finance": {
+      "outstandingBalances": "Outstanding balances"
+    },
+    "bookings": {
+      "documentTitle": "Booking Management",
+      "title": "Booking management",
+      "subtitle": "Review requests and keep couples up to date.",
+      "fromDate": "From date",
+      "toDate": "To date",
+      "allBookings": "All bookings",
+      "totalValue": "Total value",
+      "noBookingsFound": "No bookings found",
+      "bookingDetails": "Booking details",
+      "bride": "Bride",
+      "groom": "Groom",
+      "guests": "Guests",
+      "depositPaid": "Deposit paid",
+      "services": "Services",
+      "actionTitle": "{{action}} booking",
+      "confirmNotice": "The couple will be notified that their booking is confirmed.",
+      "reasonNotice": "Please provide a reason. This will be stored with the booking.",
+      "reason": "Reason",
+      "reasonPlaceholder": "Reason for this change"
+    },
+    "customers": {
+      "title": "Customer Management",
+      "description": "View and maintain customer records.",
+      "totalSpent": "Total spent",
+      "bookingCount": "Booking count",
+      "searchPlaceholder": "Search customers"
+    },
+    "packages": {
+      "title": "Wedding Packages",
+      "description": "Create and maintain the packages shown across the site.",
+      "categoryIntimate": "Intimate",
+      "categoryGarden": "Garden",
+      "categoryLuxury": "Luxury",
+      "categoryTraditional": "Traditional",
+      "categoryDestination": "Destination",
+      "categoryBespoke": "Bespoke",
+      "packageName": "Package name",
+      "namePlaceholder": "e.g. The Garden Soirée",
+      "urlSlug": "URL slug",
+      "slugPlaceholder": "the-garden-soiree",
+      "duration": "Duration",
+      "durationPlaceholder": "e.g. 9 hours",
+      "capacityPlaceholder": "e.g. Up to 150 guests",
+      "tagline": "Tagline",
+      "includedItems": "Included items (comma separated)",
+      "imagePlaceholder": "https://…",
+      "searchPlaceholder": "Search packages"
+    },
+    "services": {
+      "title": "Service Management",
+      "description": "Manage additional services available during booking.",
+      "categoryPhotography": "Photography",
+      "categoryDecoration": "Decoration",
+      "categoryEntertainment": "Entertainment",
+      "categoryBeauty": "Beauty",
+      "categoryCatering": "Catering",
+      "categoryPlanning": "Planning",
+      "unit": "Unit",
+      "serviceName": "Service name",
+      "priceUnit": "Price unit",
+      "priceUnitPlaceholder": "e.g. per event",
+      "searchPlaceholder": "Search services"
+    },
+    "venues": {
+      "title": "Venue Management",
+      "description": "Manage wedding venues, capacities, amenities and imagery.",
+      "hire": "Hire",
+      "onRequest": "On request",
+      "venueName": "Venue name",
+      "typePlaceholder": "e.g. Garden",
+      "guestCapacity": "Guest capacity",
+      "hireLkr": "Venue hire (LKR)",
+      "amenities": "Amenities (comma separated)",
+      "searchPlaceholder": "Search venues"
+    },
+    "vendors": {
+      "title": "Vendor Management",
+      "description": "Keep the studio’s trusted partner network up to date.",
+      "vendor": "Vendor",
+      "contact": "Contact",
+      "vendorName": "Vendor name",
+      "contactPerson": "Contact person",
+      "searchPlaceholder": "Search vendors"
+    },
+    "schedules": {
+      "title": "Wedding Schedule",
+      "description": "Manage consultations, rehearsals and event milestones.",
+      "event": "Event",
+      "bookingId": "Booking ID",
+      "eventTitle": "Event title",
+      "timePlaceholder": "e.g. 16:00",
+      "searchPlaceholder": "Search schedule"
+    },
+    "gallery": {
+      "title": "Gallery Management",
+      "description": "Add and organise photographs shown in the public gallery.",
+      "categoryPlaceholder": "e.g. Ceremony",
+      "searchPlaceholder": "Search gallery"
+    },
+    "testimonials": {
+      "title": "Testimonials",
+      "description": "Publish and manage reviews from your couples.",
+      "review": "Review",
+      "customerName": "Customer name",
+      "ratingScale": "Rating (1–5)",
+      "eventDate": "Event date",
+      "searchPlaceholder": "Search testimonials"
+    },
+    "users": {
+      "title": "User Management",
+      "description": "Manage staff and customer accounts and their roles.",
+      "user": "User",
+      "lastLogin": "Last login",
+      "searchPlaceholder": "Search users",
+      "roles": {
+        "admin": "Admin",
+        "staff": "Staff",
+        "customer": "Customer"
+      }
+    },
+    "payments": {
+      "documentTitle": "Payment Management",
+      "title": "Payment management",
+      "subtitle": "Verify submitted payments and track outstanding balances.",
+      "verifiedRevenue": "Verified revenue",
+      "noPaymentRecords": "No payment records",
+      "verify": "Verify",
+      "paymentDetails": "Payment details",
+      "verifyPayment": "Verify payment",
+      "submitted": "Submitted"
+    },
+    "reports": {
+      "documentTitle": "Reports & Analytics",
+      "eyebrow": "Insights",
+      "title": "Reports & analytics",
+      "subtitle": "A clear view of revenue, bookings and studio performance.",
+      "revenueSixMonths": "Revenue (6 months)",
+      "bookingsSixMonths": "Bookings (6 months)",
+      "mostPopularPackage": "Most popular package",
+      "outstanding": "Outstanding",
+      "monthlyRevenue": "Monthly revenue",
+      "monthlyRevenueSubtitle": "Verified income across the last six months",
+      "bookingStatistics": "Booking statistics",
+      "bookingStatisticsSubtitle": "Total requests versus confirmed weddings",
+      "chartBookings": "Bookings",
+      "chartConfirmed": "Confirmed",
+      "venueUtilization": "Venue utilization",
+      "packagePerformance": "Package performance",
+      "popularity": "Popularity",
+      "highDemand": "High demand",
+      "standard": "Standard"
+    },
+    "settings": {
+      "documentTitle": "System Settings",
+      "title": "System settings",
+      "subtitle": "Configure the studio details that appear across the platform.",
+      "studioInformation": "Studio information",
+      "studioName": "Studio name",
+      "currency": "Currency",
+      "contactEmail": "Contact email",
+      "contactPhone": "Contact phone",
+      "businessHours": "Business hours",
+      "aboutText": "About text",
+      "bookingRules": "Booking rules",
+      "bookingRulesSubtitle": "These values feed the booking estimate shown to customers. The backend remains authoritative.",
+      "depositPercentage": "Deposit percentage",
+      "depositHint": "Used to calculate the required deposit.",
+      "cancellationWindow": "Cancellation window (days)",
+      "cancellationHint": "Minimum notice for free cancellation.",
+      "accessSecurity": "Access & security",
+      "securityDescription": "Authentication is handled by JWT tokens issued by the Spring Boot backend. Roles are checked on the server for every protected request — the interface only controls what is visible.",
+      "roleCodeAdmin": "ADMIN",
+      "roleCodeStaff": "STAFF",
+      "roleCodeCustomer": "CUSTOMER",
+      "roleAdminAccess": "Full administration access",
+      "roleStaffAccess": "Operational management access",
+      "roleCustomerAccess": "Personal bookings and payments",
+      "saveSettings": "Save settings"
+    }
+  },
+  "mock": {
+    "package": {
+      "intimate": {
+        "name": "The Intimate Vow",
+        "category": "Intimate",
+        "tagline": "A beautifully simple celebration for those closest to you.",
+        "description": "An intimate gathering designed around the two of you and your nearest circle. Every detail is considered, from the floral palette to the final toast.",
+        "includes": {
+          "coordinator": "Dedicated wedding coordinator",
+          "styling": "Venue styling & floral arrangements",
+          "photography": "Professional photography (4 hours)",
+          "ceremony": "Celebrant ceremony direction",
+          "invitations": "Personalised invitations"
+        }
+      },
+      "garden": {
+        "name": "The Garden Soirée",
+        "category": "Garden",
+        "tagline": "Golden hour, garden blooms and an evening to remember.",
+        "description": "A garden celebration layered with seasonal blooms, soft candlelight and an effortless flow from ceremony to dinner.",
+        "includes": {
+          "planning": "Full planning & on-day coordination",
+          "ceremony": "Garden ceremony design",
+          "photoVideo": "Professional photography & videography",
+          "duo": "Live acoustic duo",
+          "menuTasting": "Custom menu tasting",
+          "favours": "Guest favours"
+        }
+      },
+      "grand": {
+        "name": "The Grand Affair",
+        "category": "Luxury",
+        "tagline": "A grand, editorial celebration made for a hundred memories.",
+        "description": "Our signature full-service package. From the first moodboard to the last dance, we create a wedding that feels unmistakably yours.",
+        "includes": {
+          "design": "Full-service wedding design",
+          "styling": "Luxury venue styling & installations",
+          "media": "Photography, videography & drone",
+          "band": "Live band and DJ",
+          "stylist": "Dedicated bridal stylist",
+          "guests": "Guest experience management"
+        }
+      },
+      "heritage": {
+        "name": "The Heritage Ceremony",
+        "category": "Traditional",
+        "tagline": "Timeless rituals, honouring the traditions you hold dear.",
+        "description": "A graceful traditional ceremony with cultural rituals, thoughtful coordination and a warm, family-first atmosphere.",
+        "includes": {
+          "coordination": "Traditional ceremony coordination",
+          "decor": "Cultural décor & floral styling",
+          "photography": "Photography (6 hours)",
+          "entertainment": "Traditional entertainment",
+          "seating": "Guest seating & logistics"
+        }
+      },
+      "destination": {
+        "name": "The Destination Escape",
+        "category": "Destination",
+        "tagline": "Say I do somewhere you have always dreamed of.",
+        "description": "A destination celebration with full travel coordination, local vendor curation and a seamless guest experience.",
+        "includes": {
+          "planning": "Destination planning & logistics",
+          "travel": "Guest travel coordination",
+          "events": "Welcome event & farewell brunch",
+          "photography": "Full photography coverage",
+          "team": "On-site coordination team"
+        }
+      }
+    },
+    "duration": {
+      "hours6": "6 hours",
+      "hours8": "8 hours",
+      "hours9": "9 hours",
+      "hours12": "12 hours",
+      "days3": "3 days"
+    },
+    "capacity": {
+      "upTo60": "Up to 60 guests",
+      "upTo120": "Up to 120 guests",
+      "upTo150": "Up to 150 guests",
+      "upTo200": "Up to 200 guests",
+      "upTo300": "Up to 300 guests"
+    },
+    "venue": {
+      "grandBallroom": {
+        "name": "The Grand Ballroom",
+        "location": "Colombo 07, Western Province",
+        "type": "Ballroom",
+        "description": "A soaring ballroom with crystal chandeliers, gilded detailing and room for a truly grand celebration."
+      },
+      "gardenOfRoses": {
+        "name": "Garden of Roses",
+        "location": "Nuwara Eliya, Central Province",
+        "type": "Garden",
+        "description": "An English-style garden framed by rose arches and mountain mist — a natural setting for a romantic ceremony."
+      },
+      "oceanTerrace": {
+        "name": "The Ocean Terrace",
+        "location": "Galle, Southern Province",
+        "type": "Beachfront",
+        "description": "An open-air terrace overlooking the Indian Ocean, perfect for sunset ceremonies and long dinners under the stars."
+      },
+      "heritageCourtyard": {
+        "name": "Heritage Courtyard",
+        "location": "Kandy, Central Province",
+        "type": "Heritage",
+        "description": "A restored colonial courtyard with arched colonnades, warm stone and an old-world sense of occasion."
+      }
+    },
+    "amenity": {
+      "airConditioning": "Air conditioning",
+      "bridalSuite": "Bridal suite",
+      "cateringKitchen": "Catering kitchen",
+      "stageDanceFloor": "Stage & dance floor",
+      "parking": "Parking",
+      "gardenCeremonySpace": "Garden ceremony space",
+      "marquee": "Marquee",
+      "photographySpots": "Photography spots",
+      "oceanView": "Ocean view",
+      "openAirTerrace": "Open-air terrace",
+      "bar": "Bar",
+      "accommodation": "Accommodation",
+      "courtyard": "Courtyard",
+      "heritageInteriors": "Heritage interiors"
+    },
+    "service": {
+      "photography": {
+        "name": "Wedding Photography",
+        "category": "Photography",
+        "description": "Editorial storytelling captured with care, from getting ready to the final dance."
+      },
+      "floralDecor": {
+        "name": "Floral & Décor",
+        "category": "Decoration",
+        "description": "Seasonal blooms and considered styling that bring your palette to life."
+      },
+      "liveEntertainment": {
+        "name": "Live Entertainment",
+        "category": "Entertainment",
+        "description": "Acoustic sets, live bands and DJs to set the tone for every moment."
+      },
+      "bridalStyling": {
+        "name": "Bridal Styling",
+        "category": "Beauty",
+        "description": "Personalised hair and makeup with a calm, considered getting-ready experience."
+      },
+      "cateringMenu": {
+        "name": "Catering & Menu Design",
+        "category": "Catering",
+        "description": "A menu shaped around you, beautifully plated and beautifully served."
+      },
+      "videography": {
+        "name": "Wedding Videography",
+        "category": "Photography",
+        "description": "Cinematic films that let you relive the day exactly as it felt."
+      }
+    },
+    "priceUnit": {
+      "perEvent": "per event",
+      "perPerson": "per person",
+      "perGuest": "per guest"
+    },
+    "testimonial": {
+      "anjaliRohan": {
+        "name": "Anjali & Rohan",
+        "comment": "EverAfter made the whole day feel effortless. Every detail was considered, and we were able to actually enjoy our wedding."
+      },
+      "mihiriNuwan": {
+        "name": "Mihiri & Nuwan",
+        "comment": "The team understood exactly what we wanted and then made it better than we imagined. Our families still talk about it."
+      },
+      "shanikaDilshan": {
+        "name": "Shanika & Dilshan",
+        "comment": "Calm, professional and genuinely warm. The garden ceremony was everything we had pictured and more."
+      },
+      "kavindiAsitha": {
+        "name": "Kavindi & Asitha",
+        "comment": "Beautiful styling and wonderful coordination. The planning process was organised and stress-free."
+      }
+    },
+    "gallery": {
+      "title": {
+        "quietFirstLook": "A quiet first look",
+        "underTheArches": "Under the arches",
+        "goldenHour": "Golden hour",
+        "receptionTable": "The reception table"
+      },
+      "category": {
+        "ceremony": "Ceremony",
+        "reception": "Reception",
+        "portraits": "Portraits",
+        "details": "Details"
+      }
+    },
+    "user": {
+      "ameliaDirector": "Amelia Director",
+      "danielStaff": "Daniel Staff",
+      "nethmiPerera": "Nethmi Perera",
+      "kavindiSilva": "Kavindi Silva",
+      "ruwanJayawardena": "Ruwan Jayawardena"
+    },
+    "person": {
+      "kasunFernando": "Kasun Fernando",
+      "dilaniWickramasinghe": "Dilani Wickramasinghe",
+      "asithaPerera": "Asitha Perera"
+    },
+    "bookingNote": {
+      "ivoryRose": "We would love a soft ivory and dusty rose palette.",
+      "traditionalReception": "Traditional ceremony followed by a formal reception.",
+      "sunsetDinner": "Sunset ceremony, intimate dinner afterwards.",
+      "destinationWeekend": "Destination-style weekend celebration."
+    },
+    "vendor": {
+      "bloomBranch": {
+        "name": "Bloom & Branch",
+        "contact": "Tharindi Silva"
+      },
+      "stringQuartet": {
+        "name": "The String Quartet",
+        "contact": "Jason Perera"
+      },
+      "lensLight": {
+        "name": "Lens & Light Studio",
+        "contact": "Minoli Fernando"
+      },
+      "savourCatering": {
+        "name": "Savour Catering",
+        "contact": "Ravi Menon"
+      },
+      "category": {
+        "florist": "Florist"
+      }
+    },
+    "schedule": {
+      "finalDesignConsultation": "Final design consultation",
+      "menuTasting": "Menu tasting",
+      "rehearsal": "Rehearsal",
+      "initialConsultation": "Initial consultation",
+      "location": {
+        "studio": "EverAfter Studio",
+        "gardenOfRoses": "Garden of Roses"
+      },
+      "note": {
+        "floralPalette": "Confirm floral palette and seating plan.",
+        "ceremonyRunthrough": "Full ceremony run-through."
+      }
+    },
+    "checklist": {
+      "confirmDateVenue": "Confirm wedding date and venue",
+      "payDeposit": "Pay the booking deposit",
+      "finaliseGuestList": "Finalise guest list",
+      "chooseFloralPalette": "Choose floral palette",
+      "sendInvitations": "Send invitations",
+      "menuTasting": "Menu tasting",
+      "confirmFinalCount": "Confirm final guest count",
+      "settleBalance": "Settle outstanding balance",
+      "category": {
+        "planning": "Planning",
+        "payments": "Payments",
+        "design": "Design"
+      }
+    },
+    "notification": {
+      "bookingConfirmed": {
+        "title": "Booking confirmed",
+        "message": "Your Garden of Roses booking has been confirmed."
+      },
+      "upcomingConsultation": {
+        "title": "Upcoming consultation",
+        "message": "Final design consultation is scheduled for 28 November at 11:00."
+      },
+      "paymentReceived": {
+        "title": "Payment received",
+        "message": "We received your deposit payment of LKR 250,000."
+      },
+      "checklistReminder": {
+        "title": "Checklist reminder",
+        "message": "Two planning tasks are coming up this week."
+      }
+    },
+    "settings": {
+      "studioName": "EverAfter",
+      "address": "42 Garden Lane, Colombo 07, Sri Lanka",
+      "businessHours": "Mon – Sat, 9:00 AM – 6:00 PM",
+      "aboutText": "A wedding planning studio creating thoughtful, deeply personal celebrations."
+    }
+  }
+}
